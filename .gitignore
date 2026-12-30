@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+__pycache__/
+data/
+scripts/build.py
+LOCAL-NOTES.md
+preview.png
+!site/preview.png

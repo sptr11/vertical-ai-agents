@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vertical AI Agents — A market map by Sumit Suman</title>
+  <link rel="canonical" href="https://sptr11.github.io/vertical-ai-agents/">
+  <meta property="og:url" content="https://sptr11.github.io/vertical-ai-agents/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vertical AI Agents — A map of 145 startups">
+  <meta property="og:description" content="Explore 145 AI startups by industry, task, responsibility and business model. Compare reported funding across industries.">
+  <meta property="og:image" content="https://sptr11.github.io/vertical-ai-agents/preview.png">
+  <meta property="og:image:alt" content="Vertical AI Agents market map with companies grouped along industry lines">
+  <meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="A market map of 145 startups working in freight, manufacturing, healthcare and more. Explore what they do, who they work for and how they charge.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M3 6h2m3 0h13M3 12h2m3 0h13M3 18h2m3 0h13"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="M4 17h3q2 0 4-2l4-6q1-2 4-2h2"/><circle cx="4" cy="17" r="2.5"/><circle cx="20" cy="7" r="2.5"/></symbol>
+<symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="chain" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-1 3-3a4 4 0 0 1 6 6l-3 3m-4 2-3 3a4 4 0 0 1-6-6l3-3"/></symbol>
+</svg>
+<div class="page">
+<header>
+  <nav><a class="brand" href="https://sptr11.github.io/research/"><img alt="" src="mark.svg" width="28" height="28">Sumit Suman <span>/</span> Research</a>
+  <button id="method">About the map</button>
+  <a class="download" href="ai-at-work.csv" download><svg><use href="#download"/></svg><span>Download </span>CSV</a></nav>
+  <div class="mast">
+    <div class="eyebrow">Market map &nbsp; / &nbsp; December 2026</div>
+    <h1>Vertical AI Agents</h1>
+    <p>145 startups across 10 industry groups.</p>
+    <img class="art" src="lines.svg" alt="">
+  </div>
+  <a class="brief-link" href="brief.html">
+    <span class="signal" aria-hidden="true"></span>
+    <span class="hook"><strong>78 of 145 startups automate workflows for one company.</strong> See the breakdown by industry, task and funding.</span>
+    <span class="read-link">Read the brief <span aria-hidden="true">→</span></span>
+  </a>
+</header>
+<main>
+ <div class="tools">
+   <div class="grouping" role="group" aria-label="Group companies by">
+    <span class="eyebrow">Group by</span>
+    <button data-by="industry">Industry</button><button data-by="workflow">Workflow</button>
+    <button data-by="role">Responsibility</button><button data-by="model">Business model</button>
+   </div>
+   <label class="search"><svg><use href="#magnify"/></svg><input id="search" type="search" placeholder="Search startups or tasks" aria-label="Search companies or work" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+   <div class="views" role="group" aria-label="Display">
+    <button data-view="map"><svg><use href="#map"/></svg>Map</button><button data-view="list"><svg><use href="#list"/></svg>List</button>
+   </div>
+ </div>
+ <div class="key">
+    <div id="keytext"></div>
+    <div class="filter">
+     <button id="clear" hidden>Clear all</button>
+     <label><select id="line" aria-label="Filter by line"></select></label>
+    </div>
+ </div>
+ <div id="live" role="status" class="sr"></div>
+ <div id="results"></div>
+ <noscript>Enable JavaScript to use the map or <a href="ai-at-work.csv">open the CSV</a>.</noscript>
+</main>
+<footer><p>Research by <a href="https://sptr11.github.io/">Sumit Suman</a> · December 28, 2026</p>
+<div><a href="https://sptr11.github.io/time-real-estate/">Time real estate ↗</a><a href="https://sptr11.github.io/humans-and-agents/">How humans and agents talk ↗</a></div></footer>
+</div>
+<dialog id="drawer" aria-labelledby="panel-title">
+ <div class="rail"><span id="rail-title" class="eyebrow"></span><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div id="panel"></div>
+</dialog>
+</body>
+</html>
