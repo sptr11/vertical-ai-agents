@@ -24,4 +24,4 @@ The static site has no runtime dependencies. Run `python3 scripts/check.py` to c
 
 The visual design draws on the lines and stations in John Walley’s [d3-tube-map](https://github.com/johnwalley/d3-tube-map). This project uses its own layout code and artwork.
 
-Research by [Sumit Suman](https://sptr11.github.io/research/).
+Research by [Sumit](https://sptr11.github.io/research/).
